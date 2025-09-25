@@ -28,10 +28,10 @@ A real-time video conferencing web application inspired by Google Meet. This pro
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/monika2240/Google_meet_clone.git
+   https://github.com/mallamsathwika/Video-Chat-Application.git
 2. Navigate to the project folder
      ```bash
-   cd Google_meet_clone
+   cd Video-Chat-Application
 
 3. Install dependencies
     ```bash
